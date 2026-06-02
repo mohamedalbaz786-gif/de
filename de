@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>متجر الأناقة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- الهيدر -->
+  <header>
+    <h1>متجر الأناقة</h1>
+    <nav>
+      <a href="#">الرئيسية</a>
+      <a href="#">المنتجات</a>
+      <a href="#">من نحن</a>
+      <a href="#">تواصل</a>
+    </nav>
+  </header>
+
+  <!-- البانر -->
+  <section class="hero">
+    <h2>أحدث صيحات الموضة</h2>
+    <p>تسوق أفضل الملابس بأسعار مناسبة</p>
+    <button onclick="showMessage()">تسوق الآن</button>
+  </section>
+
+  <!-- المنتجات -->
+  <section class="products">
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="">
+      <h3>قميص كاجوال</h3>
+      <p>250 جنيه</p>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="">
+      <h3>جاكيت شتوي</h3>
+      <p>600 جنيه</p>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/200" alt="">
+      <h3>بنطلون جينز</h3>
+      <p>400 جنيه</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 متجر الأناقة - جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
